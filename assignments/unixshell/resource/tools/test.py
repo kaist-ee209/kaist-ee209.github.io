@@ -7,6 +7,8 @@ import difflib
 import re
 import shutil
 
+import utils.transport
+import utils.session
 ROOT = os.path.dirname(__file__)
 
 def parse_args():
