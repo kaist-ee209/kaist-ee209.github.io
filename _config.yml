@@ -32,7 +32,7 @@ exclude:
   # - assignments/assignment2
   # - assignments/assignment3
   # - assignments/assignment4
-  - assignments/assignment5
+  # - assignments/assignment5
   # assignments original files
   - assignments/tokenizer
   - assignments/string
